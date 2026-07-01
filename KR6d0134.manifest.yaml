@@ -1,0 +1,467 @@
+canonical_identifier: bkk:krp/KR6d0134/v1
+canonical_location: https://kanripo.org/bkk/KR6d0134/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 刪定止觀
+  identifiers:
+    alt_id:
+    - X55n0915
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0915.xml
+    old_id: X55n0915
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0134_000.yaml, hash: 'sha256:d04bc904a8a0397f6828aad6f6c2276d2e8164e9014d48779ae71b3a085870b4'}
+  - {seq: 1, filename: KR6d0134_001.yaml, hash: 'sha256:4104c8ecc83c199a1882369f3183abb0c71cd7e7fd976c15146751535f4aecd9'}
+  - {seq: 2, filename: KR6d0134_002.yaml, hash: 'sha256:735bb5105aa40baf4e5668385e959f5a4791f0ddb1c9ea9f6c410ce727d607a3'}
+  - {seq: 3, filename: KR6d0134_003.yaml, hash: 'sha256:fe40f2a1319f2b860368232eb793c0d12868052d6d156742641fa9d7f253176c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0134_000.markers.yaml, hash: 'sha256:7e86084a415d65b4f977f37c16dc73278c82c950f1fb5b7cfb42ff5036c46869'}
+  - {seq: 1, role: markers, filename: assets/KR6d0134_001.markers.yaml, hash: 'sha256:a88385580bdf0262e6259ff9c3a394e1c6135fea1ef3082f5111e8e442bed0f2'}
+  - {seq: 2, role: markers, filename: assets/KR6d0134_002.markers.yaml, hash: 'sha256:2d22f6de105e47923b4b915c14294a98657f90bb6cd38af0da73a8cb1bb5bee4'}
+  - {seq: 3, role: markers, filename: assets/KR6d0134_003.markers.yaml, hash: 'sha256:ee9de465843ff83a7a4705c957ce1ca76bfdb6d5bc61834f9f21e23bb0a325ca'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0134_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 915-A 重刊刪定止觀序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6d0134_X_000-mulu-2
+    span:
+    - front
+    - 174
+    - 174
+  label: 止觀十大章
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6d0134_X_000-mulu-3
+    span:
+    - front
+    - 414
+    - 414
+  label: No. 915-B 天台止觀統例
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 21916
+  label: 刪定止觀卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-1
+    span:
+    - body
+    - 2
+    - 2
+  label: 敘緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-2
+    span:
+    - body
+    - 1659
+    - 1659
+  label: 大意第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-3
+    span:
+    - body
+    - 1696
+    - 1696
+  label: 發大心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-4
+    span:
+    - body
+    - 6116
+    - 6116
+  label: 修大行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-5
+    span:
+    - body
+    - 10144
+    - 10144
+  label: 感大果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-6
+    span:
+    - body
+    - 10173
+    - 10173
+  label: 裂大網
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-7
+    span:
+    - body
+    - 10247
+    - 10247
+  label: 歸大處
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-8
+    span:
+    - body
+    - 10690
+    - 10690
+  label: 釋名第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-9
+    span:
+    - body
+    - 11686
+    - 11686
+  label: 釋體第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-10
+    span:
+    - body
+    - 15186
+    - 15186
+  label: 攝法第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-11
+    span:
+    - body
+    - 16407
+    - 16407
+  label: 偏圓第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0134_X_001-mulu-12
+    span:
+    - body
+    - 17813
+    - 17813
+  label: 方便第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 21671
+  label: 刪定止觀卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-1
+    span:
+    - body
+    - 2
+    - 2
+  label: 正觀第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-2
+    span:
+    - body
+    - 1085
+    - 1085
+  label: 第一觀陰入界境
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-3
+    span:
+    - body
+    - 1522
+    - 1522
+  label: 觀心為不思議境者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-4
+    span:
+    - body
+    - 4787
+    - 4787
+  label: 起慈悲發真正菩提心者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-5
+    span:
+    - body
+    - 5295
+    - 5295
+  label: 善巧安心者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-6
+    span:
+    - body
+    - 6682
+    - 6682
+  label: 破法徧者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-7
+    span:
+    - body
+    - 19237
+    - 19237
+  label: 識通塞者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-8
+    span:
+    - body
+    - 19866
+    - 19866
+  label: 道品調適者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-9
+    span:
+    - body
+    - 20436
+    - 20436
+  label: 助道對治者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-10
+    span:
+    - body
+    - 20598
+    - 20598
+  label: 知次位者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-11
+    span:
+    - body
+    - 20678
+    - 20678
+  label: 安忍者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0134_X_002-mulu-12
+    span:
+    - body
+    - 20789
+    - 20789
+  label: 無法愛者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 16822
+  label: 刪定止觀卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 第二觀煩惱境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-2
+    span:
+    - body
+    - 1352
+    - 1352
+  label: 第三觀病患境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-3
+    span:
+    - body
+    - 4162
+    - 4162
+  label: 第四觀業相境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-4
+    span:
+    - body
+    - 6006
+    - 6006
+  label: 第五觀魔境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-5
+    span:
+    - body
+    - 7020
+    - 7020
+  label: 第六觀禪定境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-6
+    span:
+    - body
+    - 12241
+    - 12241
+  label: 第七觀諸見境
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-7
+    span:
+    - body
+    - 16204
+    - 16204
+  label: 第八上慢境(闕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-8
+    span:
+    - body
+    - 16210
+    - 16210
+  label: 第九二乘境(闕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-9
+    span:
+    - body
+    - 16216
+    - 16216
+  label: 第十菩薩境(闕)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-10
+    span:
+    - body
+    - 16227
+    - 16227
+  label: 果報第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-11
+    span:
+    - body
+    - 16257
+    - 16257
+  label: 起教第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-12
+    span:
+    - body
+    - 16289
+    - 16289
+  label: 指歸第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0134_X_003-mulu-13
+    span:
+    - body
+    - 16313
+    - 16313
+  label: 結語
+  type: mulu
+  level: 1
+hash: sha256:8c2e301ed5697e2e8d0bfdaca3b50413e819beb596f07aa37b29b1a9318a47e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
