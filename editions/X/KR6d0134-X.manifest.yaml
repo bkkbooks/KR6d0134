@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0134_000-X.yaml, hash: 'sha256:d1ea62749ea954c1100e7fba0de350e7ceeb8e69b056aea537fdd0d99a71c203'}
+  - {seq: 0, filename: KR6d0134_000-X.yaml, hash: 'sha256:ca3b328bc90ede0d80b6a1a2a81df1fb1235187ddb8b85c76aa485792b32fdf1'}
   - {seq: 1, filename: KR6d0134_001-X.yaml, hash: 'sha256:ab761fac6d7696fa23825ef5586419595fb7cc52730d3ef61396dfde03fe90b4'}
   - {seq: 2, filename: KR6d0134_002-X.yaml, hash: 'sha256:39426d7be3dd12c23aee0d2fb4aba9a29452da1876a9faee3d4d4b985e7ac9de'}
   - {seq: 3, filename: KR6d0134_003-X.yaml, hash: 'sha256:e47b16009d6d9611ac916790da3e5c8a939bb83e33b2f2c44bf56cd960e9bafa'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0134_000-X.markers.yaml, hash: 'sha256:e5e1c498deb5ee832d9d031405dfaee0a59c878d4ce01cff25c6f891c39fb9f2'}
+  - {seq: 0, role: markers, filename: assets/KR6d0134_000-X.markers.yaml, hash: 'sha256:24c0d9b25979676071c2c0567630c9c374e8142e90a977f109f3bcceab04b2f4'}
   - {seq: 1, role: markers, filename: assets/KR6d0134_001-X.markers.yaml, hash: 'sha256:1653da9839ae8086faaaa876e9f93d9cfbea5ca16f751412bf60142f9414ddc3'}
   - {seq: 2, role: markers, filename: assets/KR6d0134_002-X.markers.yaml, hash: 'sha256:aef37e8f06b7be0557054fb3f7b0dec7b512dcda6d45285d515543a31090cbef'}
   - {seq: 3, role: markers, filename: assets/KR6d0134_003-X.markers.yaml, hash: 'sha256:87a17a65ccbb5b4c53cfd43fc72cf5cc6f28165ee503b6f4f6477e6b2aa8545c'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0134_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 915-A 重刊刪定止觀序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0134_X_000-mulu-2
     span:
-    - front
+    - body
     - 174
     - 174
   label: 止觀十大章
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0134_X_000-mulu-3
     span:
-    - front
+    - body
     - 414
     - 414
   label: No. 915-B 天台止觀統例
@@ -459,4 +459,4 @@ table_of_contents:
   label: 結語
   type: mulu
   level: 1
-hash: sha256:5478f63aaa8bf6ca7ca1213bf40de4cabdd1372d4a5fc4e599e64923ccd37fc7
+hash: sha256:4f61b1443a738e8947ccf85725d8812262f5214e64078f649c3d6eda6e6d208a
